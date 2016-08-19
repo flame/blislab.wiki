@@ -13,7 +13,7 @@ memories (multiple caches). It does so by building on the insights that
 underly the BLAS-like Library Instantiation Software (BLIS) framework by
 exposing a simplified “sandbox” that mimics the implementation in BLIS.
 As such, it also becomes a vehicle for the "crowd sourcing" of the
-optimization of BLIS. We call this set of exercises "[BLISlab]"(https://github.com/flame/blislab).
+optimization of BLIS. We call this set of exercises [BLISlab](https://github.com/flame/blislab).
 
 
 Introduction
@@ -41,7 +41,7 @@ BLAS will benefit from such optimizations.
 The BLAS are divided into three sets: the level-1 BLAS (vector-vector
 operations), the level-2 BLAS (matrix-vector operations), and the
 level-3 BLAS (matrix-matrix operations). The last set benefits from the
-fact that, if all matrix operands are $ n \times n$ in size,
+fact that, if all matrix operands are n \times n in size,
 $ O( n^3 ) $ floating point operations are performed with $ O( n^2 ) $
 data so that the cost of moving data between memory layers (main memory,
 the caches, and the registers) can be amortized over many computations.
