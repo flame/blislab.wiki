@@ -159,7 +159,7 @@ Acknowledgments
 
 We thank the other members of the Science of High-Performance Computing
 (SHPC) team for their support. This research was partially sponsored by
-the Nantional Science Foundation grant ACI-1148125/1340293 and Intel
+the National Science Foundation grant ACI-1148125/1340293 and Intel
 through its funding of the SHPC group as an Intel Parallel Computing
 Center.
 
